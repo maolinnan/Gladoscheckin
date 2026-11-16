@@ -28,13 +28,13 @@ ENV_COOKIES = "GLADOS_COOKIES"
 ENV_EXCHANGE_PLAN = "GLADOS_EXCHANGE_PLAN"
 
 # API URLs
-CHECKIN_URL = "https://glados.cloud/api/user/checkin"
-STATUS_URL = "https://glados.cloud/api/user/status"
-POINTS_URL = "https://glados.cloud/api/user/points"
-EXCHANGE_URL = "https://glados.cloud/api/user/exchange"
+CHECKIN_URL = "https://glados.network/api/user/checkin"
+STATUS_URL = "https://glados.network/api/user/status"
+POINTS_URL = "https://glados.network/api/user/points"
+EXCHANGE_URL = "https://glados.network/api/user/exchange"
 
 # POST DATA
-CHECKIN_DATA = {"token": "glados.cloud"} 
+CHECKIN_DATA = {"token": "glados.network"} 
 
 # Request Headers
 HEADERS_TEMPLATE = {
