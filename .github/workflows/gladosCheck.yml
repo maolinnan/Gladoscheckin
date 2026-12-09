@@ -8,7 +8,9 @@ on:
       - 'README.md'
       - 'imgs/'
   schedule:
-    - cron: '0 4,10 * * *'
+    - cron: '13 2 * * *'   # 北京时间 10:13
+    - cron: '41 8 * * *'   # 北京时间 16:41
+    - cron: '26 14 * * *'  # 北京时间 22:26
   watch:
     types: started
 
